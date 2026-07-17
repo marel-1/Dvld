@@ -1,0 +1,9 @@
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Business Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Business Layer.pdb
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Data Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Data Layer.pdb
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.csproj.AssemblyReference.cache
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.csproj.CoreCompileInputs.cache
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business.38778CEF.Up2Date
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.pdb

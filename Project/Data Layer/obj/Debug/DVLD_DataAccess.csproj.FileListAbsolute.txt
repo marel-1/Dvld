@@ -1,0 +1,6 @@
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\bin\Debug\Data Layer.dll
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\bin\Debug\Data Layer.pdb
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\obj\Debug\DVLD_DataAccess.csproj.AssemblyReference.cache
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\obj\Debug\DVLD_DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\obj\Debug\Data Layer.dll
+C:\Users\tokyl\Downloads\Dvld\Project\Data Layer\obj\Debug\Data Layer.pdb

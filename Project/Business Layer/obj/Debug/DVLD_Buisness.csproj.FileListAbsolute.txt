@@ -1,0 +1,18 @@
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Business Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Business Layer.pdb
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Data Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\bin\Debug\Data Layer.pdb
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\DVLD_Buisness.csproj.AssemblyReference.cache
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\DVLD_Buisness.csproj.CoreCompileInputs.cache
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\DVLD_Bui.E5CEC4E3.Up2Date
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.dll
+C:\Users\tokyl\source\repos\Business Layer\obj\Debug\Business Layer.pdb
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\bin\Debug\Business Layer.dll
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\bin\Debug\Business Layer.pdb
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\bin\Debug\Data Layer.dll
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\bin\Debug\Data Layer.pdb
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\obj\Debug\DVLD_Buisness.csproj.AssemblyReference.cache
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\obj\Debug\DVLD_Buisness.csproj.CoreCompileInputs.cache
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\obj\Debug\DVLD_Bui.E5CEC4E3.Up2Date
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\obj\Debug\Business Layer.dll
+C:\Users\tokyl\Downloads\Dvld\Project\Business Layer\obj\Debug\Business Layer.pdb

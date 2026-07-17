@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Business Layer/DVLD_Buisness.csproj" Id="2ff5e564-8426-4c76-96ff-caae7a1c7d0d" />
+  <Project Path="../Data Layer/DVLD_DataAccess.csproj" Id="4b710711-68f8-4796-82ce-7f311200ab0c" />
+  <Project Path="DVLD_Project.csproj" Id="29bcb047-c2d1-483e-a704-f33afa78882f" />
+</Solution>

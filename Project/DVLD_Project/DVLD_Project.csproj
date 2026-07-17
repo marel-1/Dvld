@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{29BCB047-C2D1-483E-A704-F33AFA78882F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DVLD_Project</RootNamespace>
+    <AssemblyName>DVLD_Project</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2">
+      <HintPath>..\..\..\..\..\Guna-UI-main\packages\Guna.UI2.WinForms.2.0.4.6\lib\net45\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="stdole, Version=7.0.3300.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+    <Reference Include="System">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Applicationtype\Forms\MangeApplicationtypesform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applicationtype\Forms\MangeApplicationtypesform.Designer.cs">
+      <DependentUpon>MangeApplicationtypesform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Applicationtype\Forms\UpdateApplictaiontypeform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Applicationtype\Forms\UpdateApplictaiontypeform.Designer.cs">
+      <DependentUpon>UpdateApplictaiontypeform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="clsUtil.cs" />
+    <Compile Include="DetainedLicense\DetainLicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DetainedLicense\DetainLicenseForm.Designer.cs">
+      <DependentUpon>DetainLicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DetainedLicense\MangeDetainLicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DetainedLicense\MangeDetainLicenseForm.Designer.cs">
+      <DependentUpon>MangeDetainLicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DetainedLicense\ReleaseDetainedLicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DetainedLicense\ReleaseDetainedLicenseForm.Designer.cs">
+      <DependentUpon>ReleaseDetainedLicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Driver\controls\DriverLicenseinfoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Driver\controls\DriverLicenseinfoControl.Designer.cs">
+      <DependentUpon>DriverLicenseinfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Driver\controls\DriverLicensesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Driver\controls\DriverLicensesControl.Designer.cs">
+      <DependentUpon>DriverLicensesControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Driver\Forms\DriverLicenseinfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Driver\Forms\DriverLicenseinfoForm.Designer.cs">
+      <DependentUpon>DriverLicenseinfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Driver\Forms\ListDrivers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Driver\Forms\ListDrivers.Designer.cs">
+      <DependentUpon>ListDrivers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Global\clsGlobal.cs" />
+    <Compile Include="InternationalLicenses\controls\InternationalLicenseInfoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InternationalLicenses\controls\InternationalLicenseInfoControl.Designer.cs">
+      <DependentUpon>InternationalLicenseInfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InternationalLicenses\forms\InternationalLicenseInfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InternationalLicenses\forms\InternationalLicenseInfoForm.Designer.cs">
+      <DependentUpon>InternationalLicenseInfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InternationalLicenses\forms\NewInternationalLicensesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InternationalLicenses\forms\NewInternationalLicensesForm.Designer.cs">
+      <DependentUpon>NewInternationalLicensesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Forms\IssueLicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Forms\IssueLicenseForm.Designer.cs">
+      <DependentUpon>IssueLicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Forms\LicenseHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Forms\LicenseHistoryForm.Designer.cs">
+      <DependentUpon>LicenseHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Forms\ReNewLocalDrivingLicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Forms\ReNewLocalDrivingLicenseForm.Designer.cs">
+      <DependentUpon>ReNewLocalDrivingLicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="License\Forms\ReplaceLostOrDamagedLicense.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License\Forms\ReplaceLostOrDamagedLicense.Designer.cs">
+      <DependentUpon>ReplaceLostOrDamagedLicense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Local Driving License\controls\DrivingLicenseApplcationInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Local Driving License\controls\DrivingLicenseApplcationInfo.Designer.cs">
+      <DependentUpon>DrivingLicenseApplcationInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Local Driving License\controls\LicenseinfoWithFilterControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Local Driving License\controls\LicenseinfoWithFilterControl.Designer.cs">
+      <DependentUpon>LicenseinfoWithFilterControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\AddorUpdateLocalDrivingLicenseApplicationform.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\AddorUpdateLocalDrivingLicenseApplicationform.Designer.cs">
+      <DependentUpon>AddorUpdateLocalDrivingLicenseApplicationform.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\ListLocalDrivingLicesnseApplicationsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\ListLocalDrivingLicesnseApplicationsForm.Designer.cs">
+      <DependentUpon>ListLocalDrivingLicesnseApplicationsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\LocalDrivingLicenseInfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Local Driving License\Forms\LocalDrivingLicenseInfoForm.Designer.cs">
+      <DependentUpon>LocalDrivingLicenseInfoForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogInForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogInForm.Designer.cs">
+      <DependentUpon>LogInForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PeopleList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PeopleList.Designer.cs">
+      <DependentUpon>PeopleList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PersonInfoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PersonInfoControl.Designer.cs">
+      <DependentUpon>PersonInfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PersonInfoWithFilter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\controls\PersonInfoWithFilter.Designer.cs">
+      <DependentUpon>PersonInfoWithFilter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\AddOrUpdatePersonForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\AddOrUpdatePersonForm.Designer.cs">
+      <DependentUpon>AddOrUpdatePersonForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\FindPersonForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\FindPersonForm.Designer.cs">
+      <DependentUpon>FindPersonForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\PepoleListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\PepoleListForm.Designer.cs">
+      <DependentUpon>PepoleListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\PersonDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PeopleFolder\Forms\PersonDetailsForm.Designer.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TestAppointment\Controls\AddorUpdateTestAppointmentControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="TestAppointment\Controls\AddorUpdateTestAppointmentControl.Designer.cs">
+      <DependentUpon>AddorUpdateTestAppointmentControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\AddorUpdateTestAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\AddorUpdateTestAppointment.Designer.cs">
+      <DependentUpon>AddorUpdateTestAppointment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\AddOrUpdateTestAppointmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\AddOrUpdateTestAppointmentForm.Designer.cs">
+      <DependentUpon>AddOrUpdateTestAppointmentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\ListTestAppointmentsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestAppointment\Forms\ListTestAppointmentsForm.Designer.cs">
+      <DependentUpon>ListTestAppointmentsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Control\SecheduledTestControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Tests\Control\SecheduledTestControl.Designer.cs">
+      <DependentUpon>SecheduledTestControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Tests\Forms\TakeTest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tests\Forms\TakeTest.Designer.cs">
+      <DependentUpon>TakeTest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestTypes\Forms\MangeTestTypesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestTypes\Forms\MangeTestTypesForm.Designer.cs">
+      <DependentUpon>MangeTestTypesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TestTypes\Forms\UpdateTestTypeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TestTypes\Forms\UpdateTestTypeForm.Designer.cs">
+      <DependentUpon>UpdateTestTypeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\controls\UserInfoControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Users\controls\UserInfoControl.Designer.cs">
+      <DependentUpon>UserInfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\AddorUpdateUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\AddorUpdateUser.Designer.cs">
+      <DependentUpon>AddorUpdateUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\ChangeUserPasswordForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\ChangeUserPasswordForm.Designer.cs">
+      <DependentUpon>ChangeUserPasswordForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\ListUsers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\ListUsers.Designer.cs">
+      <DependentUpon>ListUsers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Users\Forms\UserInfoForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Users\Forms\UserInfoForm.Designer.cs">
+      <DependentUpon>UserInfoForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Applicationtype\Forms\MangeApplicationtypesform.resx">
+      <DependentUpon>MangeApplicationtypesform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Applicationtype\Forms\UpdateApplictaiontypeform.resx">
+      <DependentUpon>UpdateApplictaiontypeform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DetainedLicense\DetainLicenseForm.resx">
+      <DependentUpon>DetainLicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DetainedLicense\MangeDetainLicenseForm.resx">
+      <DependentUpon>MangeDetainLicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DetainedLicense\ReleaseDetainedLicenseForm.resx">
+      <DependentUpon>ReleaseDetainedLicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driver\controls\DriverLicenseinfoControl.resx">
+      <DependentUpon>DriverLicenseinfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driver\controls\DriverLicensesControl.resx">
+      <DependentUpon>DriverLicensesControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driver\Forms\DriverLicenseinfoForm.resx">
+      <DependentUpon>DriverLicenseinfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Driver\Forms\ListDrivers.resx">
+      <DependentUpon>ListDrivers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InternationalLicenses\controls\InternationalLicenseInfoControl.resx">
+      <DependentUpon>InternationalLicenseInfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InternationalLicenses\forms\InternationalLicenseInfoForm.resx">
+      <DependentUpon>InternationalLicenseInfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InternationalLicenses\forms\NewInternationalLicensesForm.resx">
+      <DependentUpon>NewInternationalLicensesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Forms\IssueLicenseForm.resx">
+      <DependentUpon>IssueLicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Forms\LicenseHistoryForm.resx">
+      <DependentUpon>LicenseHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Forms\ReNewLocalDrivingLicenseForm.resx">
+      <DependentUpon>ReNewLocalDrivingLicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License\Forms\ReplaceLostOrDamagedLicense.resx">
+      <DependentUpon>ReplaceLostOrDamagedLicense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Local Driving License\controls\DrivingLicenseApplcationInfo.resx">
+      <DependentUpon>DrivingLicenseApplcationInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Local Driving License\controls\LicenseinfoWithFilterControl.resx">
+      <DependentUpon>LicenseinfoWithFilterControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Local Driving License\Forms\AddorUpdateLocalDrivingLicenseApplicationform.resx">
+      <DependentUpon>AddorUpdateLocalDrivingLicenseApplicationform.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Local Driving License\Forms\ListLocalDrivingLicesnseApplicationsForm.resx">
+      <DependentUpon>ListLocalDrivingLicesnseApplicationsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Local Driving License\Forms\LocalDrivingLicenseInfoForm.resx">
+      <DependentUpon>LocalDrivingLicenseInfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogInForm.resx">
+      <DependentUpon>LogInForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\controls\PeopleList.resx">
+      <DependentUpon>PeopleList.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\controls\PersonInfoControl.resx">
+      <DependentUpon>PersonInfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\controls\PersonInfoWithFilter.resx">
+      <DependentUpon>PersonInfoWithFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\Forms\AddOrUpdatePersonForm.resx">
+      <DependentUpon>AddOrUpdatePersonForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\Forms\FindPersonForm.resx">
+      <DependentUpon>FindPersonForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\Forms\PepoleListForm.resx">
+      <DependentUpon>PepoleListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PeopleFolder\Forms\PersonDetailsForm.resx" />
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="TestAppointment\Controls\AddorUpdateTestAppointmentControl.resx">
+      <DependentUpon>AddorUpdateTestAppointmentControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestAppointment\Forms\AddorUpdateTestAppointment.resx">
+      <DependentUpon>AddorUpdateTestAppointment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestAppointment\Forms\AddOrUpdateTestAppointmentForm.resx">
+      <DependentUpon>AddOrUpdateTestAppointmentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestAppointment\Forms\ListTestAppointmentsForm.resx">
+      <DependentUpon>ListTestAppointmentsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Control\SecheduledTestControl.resx">
+      <DependentUpon>SecheduledTestControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Tests\Forms\TakeTest.resx">
+      <DependentUpon>TakeTest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestTypes\Forms\MangeTestTypesForm.resx">
+      <DependentUpon>MangeTestTypesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TestTypes\Forms\UpdateTestTypeForm.resx">
+      <DependentUpon>UpdateTestTypeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\controls\UserInfoControl.resx">
+      <DependentUpon>UserInfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\AddorUpdateUser.resx">
+      <DependentUpon>AddorUpdateUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\ChangeUserPasswordForm.resx">
+      <DependentUpon>ChangeUserPasswordForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\ListUsers.resx">
+      <DependentUpon>ListUsers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Users\Forms\UserInfoForm.resx">
+      <DependentUpon>UserInfoForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business Layer\DVLD_Buisness.csproj">
+      <Project>{2ff5e564-8426-4c76-96ff-caae7a1c7d0d}</Project>
+      <Name>DVLD_Buisness</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-search-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user-avatar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\passport.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schedule.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pT7K76y8c.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\camera.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\camera %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\male_3877812.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\femenine.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\email.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\phone-call.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\countries.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\address.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\diskette.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-person-2646097_1280.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-person-2646097_12801.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1280x1024-2398227-200.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gender.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\employee-details-and-details-icon-concept-vector.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-users-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-users-94.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-users-48 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\community_users_12977.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rotation_102346.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-user-48 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\add-user_9506027.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-next-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-next-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\password-cracking.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\application1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driver-license.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-date-to-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pay-64.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-list-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\notes_edit_modify_icon_143729.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pass.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-questions-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clipboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye-scanner.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\studying.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\project-status_8161959.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exam.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\examination.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search-file.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driving-license.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\id-card.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\participant.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-vision-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye-test.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driving-school.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\write.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\eye-test1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\receipt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\id.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-properties-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\test.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\checklist.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sticky-notes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-test-results-32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driving-license %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driver-license %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\certificate.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\male-and-female.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\calendar %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\conversation.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-why-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\birthday.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\expired.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license %283%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license %283%291.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-cancel-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driving.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driver.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\driver1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\information.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-driver-license-48 %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-international-license-50.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\international.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\license %284%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Pics\transport_16494195.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Pics\padlock.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unlock %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Pics\unsafe.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reset-password.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exam %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="README.md" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
